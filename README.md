@@ -71,11 +71,15 @@
   - Linux OS / Server management
 
 ### Other Projects
-  - Home Secuirty
+  - Home Lab
     - [x] Proxmox
-    - [ ] OPNsense
+    - [-] OPNsense
     - [x] AdGuard / Pi-Hole
-    - [ ] Alexa --> Home Assistant [Zigbee / Thread / Z-Wave ?]
+    - [x] ~~Alexa~~ --> Home Assistant
+    - [x] FreshRSS
+    - [x] Hermes
+    - [ ] Voice Assistant
+    - [ ] ESP32 integration
 
   - 3D Printing
     - [x] FDM Printer (Elegoo)
